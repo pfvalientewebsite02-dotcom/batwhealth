@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="BATWHEALTH logo">
+  <path d="M32 3 L56 11 V30 C56 45 46 56 32 61 C18 56 8 45 8 30 V11 Z" fill="#1E40AF" stroke="#93C5FD" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M32 33 C32 22 38 15 48 14 C49 24 43 32 32 33 Z" fill="#93C5FD"/>
+  <path d="M32 33 C32 25 27 19 19 18 C18 26 23 32 32 33 Z" fill="#DBEAFE"/>
+  <path d="M14 42 H24 L28 36 L33 48 L37 40 H50" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
